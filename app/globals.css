@@ -5,6 +5,9 @@
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
+  :root {
+    --radius: 0.5rem; /* Padrão Tailwind */
+  }
   .dark {
     --background: hsl(225 9% 9%);
     --foreground: hsl(210 40% 98%);
