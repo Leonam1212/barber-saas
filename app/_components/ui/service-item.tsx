@@ -10,7 +10,7 @@ interface ServiceItemProps {
 const ServiceItem = ({ service }: ServiceItemProps) => {
   return (
     <Card>
-      <CardContent className="flex items-center gap-3 p-3">
+      <CardContent className="flex items-center gap-3">
         <div className="relative max-h-27.5 min-h-27.5 max-w-27.5 min-w-27.5">
           <Image
             src={service.imageUrl}
@@ -25,7 +25,7 @@ const ServiceItem = ({ service }: ServiceItemProps) => {
           <p className="text-sm text-gray-400">{service.description}</p>
 
           <div className="item-center flex justify-between">
-            <p className="text-primary text-sm font-bold">
+            <p className="text-primary flex items-center text-sm font-bold">
               {Intl.NumberFormat("pt-BR", {
                 style: "currency",
                 currency: "BRL",
