@@ -1,6 +1,8 @@
 import { Button } from "@/app/_components/ui/button"
 import PhoneItem from "@/app/_components/ui/phone-item"
 import ServiceItem from "@/app/_components/ui/service-item"
+import { Sheet, SheetTrigger } from "@/app/_components/ui/sheet"
+import SidebarSheet from "@/app/_components/ui/sidebar-sheet"
 import { db } from "@/app/_lib/prisma"
 import {
   ChevronLeftIcon,
@@ -54,13 +56,18 @@ const BarbeshopPage = async ({ params }: BarbershopPageProps) => {
           </Link>
         </Button>
 
-        <Button
-          className="absolute top-4 right-4"
-          size="icon"
-          variant="secondary"
-        >
-          <MenuIcon />
-        </Button>
+        <Sheet>
+          <SheetTrigger>
+            <Button
+              className="absolute top-4 right-4"
+              variant="outline"
+              size="icon"
+            >
+              <MenuIcon />
+            </Button>
+          </SheetTrigger>
+          <SidebarSheet />
+        </Sheet>
       </div>
 
       <div className="border-b border-solid p-5">
